@@ -1,0 +1,44 @@
+# ARA 3058 · Myth Chronicler · Labyrinths — local files that never enter the annals
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests run with plain `node tests/run.mjs`, no dependencies)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.cache/
+
+# Chronicle drafts and personal annals (keep readers' myths local-first)
+drafts/
+annals.local.md
+*.local.md
+myth-notes/
+
+# Build or export artifacts (the site is a single static page)
+dist/
+build/
+_site/
+*.zip
+*.tar.gz
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
